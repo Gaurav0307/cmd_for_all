@@ -443,7 +443,7 @@ module.exports = [
       {
         title: 'Read a text file',
         command: 'type notes.txt',
-        output: 'Welcome to CMD4All!\nPractice daily to master Windows Command Prompt.',
+        output: 'Welcome to CMD For All!\nPractice daily to master Windows Command Prompt.',
         explanation: 'Prints the entire file directly inside CMD without launching Notepad.',
       },
       {
@@ -722,7 +722,7 @@ module.exports = [
       {
         title: 'Display PC name',
         command: 'hostname',
-        output: 'DESKTOP-CMD4ALL',
+        output: 'DESKTOP-CMDFORALL',
         explanation: 'Prints the machine name instantly.',
       },
     ],

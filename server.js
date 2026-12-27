@@ -165,7 +165,7 @@ function escapeHtmlAttr(str) {
 }
 
 function injectCommandMeta(html, cmd) {
-  const title = `${cmd.name} — Windows CMD Command Guide | CMD4All`;
+  const title = `${cmd.name} — Windows CMD Command Guide | CMD For All`;
   const desc = `${cmd.name}: ${cmd.summary} Syntax, flags, ${cmd.examples.length} examples, PowerShell & Bash equivalents.`;
   return html
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtmlAttr(title)}</title>`)
@@ -432,7 +432,7 @@ const server = http.createServer(handleRequest);
 server.listen(PORT, HOST, () => {
   const displayHost = HOST === '0.0.0.0' ? 'localhost' : HOST;
   console.log(
-    `CMD4All server running at http://${displayHost}:${PORT} (${dataset.commands.length} commands loaded)`
+    `CMD For All server running at http://${displayHost}:${PORT} (${dataset.commands.length} commands loaded)`
   );
 });
 

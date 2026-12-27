@@ -1,7 +1,7 @@
 'use strict';
 
 (function () {
-  const STORAGE_KEY = 'cmd4all_state_v1';
+  const STORAGE_KEY = 'cmd_for_all_state_v1';
   const ICONS = window.CMD_ICONS || {};
   const FEAT = window.CMD_FEATURES || {};
 
@@ -88,7 +88,7 @@
     sandbox: new window.CmdSandbox(),
     sandboxLog: [
       { text: 'Microsoft Windows [Version 10.0.26100.2894]', kind: 'info' },
-      { text: 'CMD4All Interactive Sandbox — safe in-memory terminal.', kind: 'info' },
+      { text: 'CMD For All Interactive Sandbox — safe in-memory terminal.', kind: 'info' },
       { text: 'Toggle Standard vs Admin mode above to test real UAC permissions.\n', kind: 'out' },
     ],
     sandboxHistIdx: -1,
@@ -205,16 +205,16 @@
 
   function updatePageTitle(route, cmd) {
     if (cmd) {
-      document.title = `${cmd.name} — Windows CMD Command Guide | CMD4All`;
+      document.title = `${cmd.name} — Windows CMD Command Guide | CMD For All`;
       return;
     }
     const map = {
-      home: 'CMD4All — Learn Windows Command Prompt (Beginner to Advanced)',
-      commands: 'All Windows CMD Commands | CMD4All',
-      playbooks: 'Scenario Playbooks & Workflows | CMD4All',
-      sandbox: 'Interactive CMD Sandbox & Batch Checker | CMD4All',
-      quiz: 'Quiz, Flashcards & Cheat Sheet | CMD4All',
-      saved: 'Saved Commands & Progress | CMD4All',
+      home: 'CMD For All — Learn Windows Command Prompt (Beginner to Advanced)',
+      commands: 'All Windows CMD Commands | CMD For All',
+      playbooks: 'Scenario Playbooks & Workflows | CMD For All',
+      sandbox: 'Interactive CMD Sandbox & Batch Checker | CMD For All',
+      quiz: 'Quiz, Flashcards & Cheat Sheet | CMD For All',
+      saved: 'Saved Commands & Progress | CMD For All',
     };
     document.title = map[route] || map.home;
   }
@@ -1501,10 +1501,10 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'cmd4all-script.bat';
+      a.download = 'cmd-for-all-script.bat';
       a.click();
       URL.revokeObjectURL(url);
-      showToast('Downloaded cmd4all-script.bat');
+      showToast('Downloaded cmd-for-all-script.bat');
     });
 
     // Quiz, Flashcards, Print Cheat Sheet
@@ -1541,7 +1541,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'cmd4all-progress.json';
+      a.download = 'cmd-for-all-progress.json';
       a.click();
       URL.revokeObjectURL(url);
       showToast('Progress exported');
@@ -1823,7 +1823,7 @@
     window.addEventListener('appinstalled', () => {
       state.deferredInstallPrompt = null;
       if (installBtn) installBtn.hidden = true;
-      showToast('CMD4All installed on your device!');
+      showToast('CMD For All installed on your device!');
     });
 
     installBtn?.addEventListener('click', async () => {

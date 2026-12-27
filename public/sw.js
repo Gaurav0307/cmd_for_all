@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_VERSION = 'cmd4all-v2.0.2';
+const CACHE_VERSION = 'cmd-for-all-v2.0.5';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const API_CACHE = `${CACHE_VERSION}-api`;
 

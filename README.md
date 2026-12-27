@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="#-quick-start">
-  <img src="./docs/hero-banner.svg" alt="CMD4All — Learn Windows Command Prompt" width="100%" />
+  <img src="./docs/hero-banner.svg" alt="CMD For All — Learn Windows Command Prompt" width="100%" />
 </a>
 
 <br /><br />
@@ -40,7 +40,7 @@
 ## ✨ Interactive Experience
 
 <p align="center">
-  <img src="./docs/features-preview.svg" alt="CMD4All Interactive Features Preview" width="100%" />
+  <img src="./docs/features-preview.svg" alt="CMD For All Interactive Features Preview" width="100%" />
 </p>
 
 <table>
@@ -72,7 +72,7 @@
 ## 🎯 Learning Tracks
 
 <p align="center">
-  <img src="./docs/tracks-banner.svg" alt="CMD4All Learning Tracks — Beginner 42, Intermediate 45, Advanced 43" width="100%" />
+  <img src="./docs/tracks-banner.svg" alt="CMD For All Learning Tracks — Beginner 42, Intermediate 45, Advanced 43" width="100%" />
 </p>
 
 Every single command ships with **3 real-world examples** (with realistic terminal output and plain-English explanations) — **390 examples total**.
@@ -254,6 +254,6 @@ cmd_for_all/
 
 <br /><br />
 
-*⭐ If CMD4All helped you master Windows Command Prompt, consider giving it a star!*
+*⭐ If CMD For All helped you master Windows Command Prompt, consider giving it a star!*
 
 </div>

@@ -596,7 +596,7 @@ module.exports = [
       {
         title: 'List local registered NetBIOS names',
         command: 'nbtstat -n',
-        output: '    DESKTOP-CMD4ALL<00>  UNIQUE      Registered',
+        output: '    DESKTOP-CMDFORALL<00>  UNIQUE      Registered',
         explanation: 'Verifies whether your PC advertises itself properly on the LAN.',
       },
       {

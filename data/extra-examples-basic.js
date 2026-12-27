@@ -172,13 +172,13 @@ module.exports = {
     {
       title: 'Copy computer name straight to clipboard',
       command: 'hostname | clip',
-      output: '(copied DESKTOP-CMD4ALL to clipboard)',
+      output: '(copied DESKTOP-CMDFORALL to clipboard)',
       explanation: 'Ready to paste into Remote Desktop or IT support tickets.',
     },
     {
       title: 'Compare hostname with %COMPUTERNAME%',
       command: 'echo %COMPUTERNAME%',
-      output: 'DESKTOP-CMD4ALL',
+      output: 'DESKTOP-CMDFORALL',
       explanation: 'The built-in variable works immediately without spawning `hostname.exe`.',
     },
   ],
@@ -194,7 +194,7 @@ module.exports = {
     {
       title: 'Include the current username in the title bar',
       command: 'title CMD - %USERNAME%@%COMPUTERNAME%',
-      output: '(window title shows CMD - Learner@DESKTOP-CMD4ALL)',
+      output: '(window title shows CMD - Learner@DESKTOP-CMDFORALL)',
       explanation: 'Makes it unmistakable which PC or user session a window belongs to.',
     },
     {

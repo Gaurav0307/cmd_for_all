@@ -17,7 +17,7 @@
                     children: {
                       'readme.txt': {
                         type: 'file',
-                        content: 'Welcome to CMD4All!\nTry: dir /a, mkdir labs, echo Hi > hello.txt, ipconfig /flushdns, netstat -ano | findstr 3000',
+                        content: 'Welcome to CMD For All!\nTry: dir /a, mkdir labs, echo Hi > hello.txt, ipconfig /flushdns, netstat -ano | findstr 3000',
                       },
                     },
                   },
@@ -136,8 +136,8 @@
       this.lastClipboard = '';
       this.env = {
         USERNAME: 'Learner',
-        USERDOMAIN: 'DESKTOP-CMD4ALL',
-        COMPUTERNAME: 'DESKTOP-CMD4ALL',
+        USERDOMAIN: 'DESKTOP-CMDFORALL',
+        COMPUTERNAME: 'DESKTOP-CMDFORALL',
         USERPROFILE: 'C:\\Users\\Learner',
         PATH: 'C:\\Windows\\system32;C:\\Windows;C:\\Program Files\\nodejs\\',
         OS: 'Windows_NT',
@@ -328,8 +328,8 @@
       }
 
       if (cmd === 'ver') return ok('Microsoft Windows [Version 10.0.26100.2894]');
-      if (cmd === 'whoami') return ok('desktop-cmd4all\\learner');
-      if (cmd === 'hostname') return ok('DESKTOP-CMD4ALL');
+      if (cmd === 'whoami') return ok('desktop-cmdforall\\learner');
+      if (cmd === 'hostname') return ok('DESKTOP-CMDFORALL');
       if (cmd === 'date') return ok('27-12-2026');
       if (cmd === 'time') return ok('10:30 AM');
       if (cmd === 'vol') return ok(' Volume in drive C is Windows\n Volume Serial Number is 4A9F-2C1B');
@@ -598,7 +598,7 @@
           return ok(
             [
               'Windows IP Configuration',
-              '   Host Name . . . . . . . . . . . . : DESKTOP-CMD4ALL',
+              '   Host Name . . . . . . . . . . . . : DESKTOP-CMDFORALL',
               '   Primary Dns Suffix  . . . . . . . : local',
               '',
               'Wireless LAN adapter Wi-Fi:',
@@ -674,7 +674,7 @@
       if (cmd === 'systeminfo') {
         return ok(
           [
-            'Host Name:                 DESKTOP-CMD4ALL',
+            'Host Name:                 DESKTOP-CMDFORALL',
             'OS Name:                   Microsoft Windows 11 Pro',
             'OS Version:                10.0.26100 Build 26100',
             'System Boot Time:          27-12-2026, 08:14:22',
@@ -809,7 +809,7 @@
 
       if (cmd === 'wmic') {
         const q = args.join(' ').toLowerCase();
-        if (q.includes('bios')) return ok('SerialNumber\nCMD4ALL-2026-SN01');
+        if (q.includes('bios')) return ok('SerialNumber\nCMDFORALL-2026-SN01');
         if (q.includes('memorychip')) return ok('BankLabel  Capacity    Speed\nBANK 0     8589934592  3200\nBANK 1     8589934592  3200');
         return ok('Model               Status\nNVMe SSD 512GB      OK');
       }
@@ -900,9 +900,9 @@
 
       if (cmd === 'curl') {
         if (args.some((a) => a === '-I' || a === '--head')) {
-          return ok('HTTP/1.1 200 OK\nContent-Type: text/html; charset=UTF-8\nContent-Length: 1256\nServer: CMD4All-Sandbox');
+          return ok('HTTP/1.1 200 OK\nContent-Type: text/html; charset=UTF-8\nContent-Length: 1256\nServer: CMD For All Sandbox');
         }
-        return ok('{\n  "status": "ok",\n  "message": "Simulated curl response from CMD4All sandbox"\n}');
+        return ok('{\n  "status": "ok",\n  "message": "Simulated curl response from CMD For All sandbox"\n}');
       }
 
       if (cmd === 'tar') {
@@ -918,7 +918,7 @@
       }
 
       if (cmd === 'exit') {
-        return info('You are in the CMD4All browser sandbox. Click "Reset Sandbox" anytime to start fresh.');
+        return info('You are in the CMD For All browser sandbox. Click "Reset Sandbox" anytime to start fresh.');
       }
 
       return err(`'${tokens[0]}' is not recognized as an internal or external command.\nType "help" to see all supported sandbox commands.`);

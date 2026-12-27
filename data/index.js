@@ -63,7 +63,7 @@ const counts = {
 
 module.exports = {
   meta: {
-    name: 'CMD4All',
+    name: 'CMD For All',
     version: '2.0.0',
     counts,
   },

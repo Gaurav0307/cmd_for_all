@@ -1,6 +1,6 @@
 {
-  "name": "CMD4All — Learn Windows Command Prompt",
-  "short_name": "CMD4All",
+  "name": "CMD For All — Learn Windows Command Prompt",
+  "short_name": "CMD For All",
   "description": "Mobile-first interactive guide to learn Windows CMD commands across Beginner, Intermediate, and Advanced levels — works completely offline.",
   "id": "/",
   "start_url": "/",
