@@ -1,0 +1,23 @@
+{
+  "name": "cmd-for-all",
+  "version": "1.0.0",
+  "description": "Mobile-first Progressive Web App to learn Windows Command Prompt (CMD) from Beginner to Advanced level.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "validate": "node scripts/validate-data.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "windows",
+    "cmd",
+    "command-prompt",
+    "pwa",
+    "nodejs",
+    "learning"
+  ],
+  "license": "MIT"
+}

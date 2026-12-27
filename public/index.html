@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CMD4All — Learn Windows Command Prompt (Beginner to Advanced)</title>
+  <meta name="description" content="Master 130 Windows CMD commands across Beginner, Intermediate, and Advanced levels with syntax, flags, 390+ real examples, interactive terminal sandbox, quizzes, and full offline PWA support." />
+  <meta name="theme-color" content="#0b0f14" id="meta-theme-color" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CMD4All" />
+
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <a href="/" class="brand" data-nav="home" aria-label="CMD4All Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+              <path d="M8 11l7 5-7 5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="17" y="19" width="8" height="3" rx="1.5" fill="#34d399"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>CMD4All</strong>
+            <span class="brand-sub">Windows CMD</span>
+          </span>
+        </a>
+
+        <!-- Desktop primary nav -->
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <button type="button" class="nav-link active" data-nav="home">Home</button>
+          <button type="button" class="nav-link" data-nav="commands">Commands</button>
+          <button type="button" class="nav-link" data-nav="playbooks">Playbooks</button>
+          <button type="button" class="nav-link" data-nav="sandbox">Sandbox</button>
+          <button type="button" class="nav-link" data-nav="quiz">Quiz &amp; Cards</button>
+          <button type="button" class="nav-link" data-nav="saved">Saved</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <span class="offline-pill" id="offline-pill" hidden aria-live="polite">Offline</span>
+          <button type="button" class="icon-btn" id="quick-search-btn" aria-label="Search commands" title="Search commands (Ctrl+K)">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark mode">
+            <span id="theme-icon"></span>
+          </button>
+          <button type="button" class="install-btn" id="install-btn" hidden>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12"/>
+              <path d="m7 10 5 5 5-5"/>
+              <path d="M5 21h14"/>
+            </svg>
+            <span>Install</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Container -->
+    <main class="main-content" id="main-content" tabindex="-1">
+      <div class="loading-state" id="loading-state">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Loading Windows CMD library…</p>
+      </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <button type="button" class="bottom-nav-item active" data-nav="home">
+        <span class="bnav-icon" data-icon="home"></span>
+        <span>Home</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="commands">
+        <span class="bnav-icon" data-icon="book"></span>
+        <span>Commands</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="sandbox">
+        <span class="bnav-icon" data-icon="terminal"></span>
+        <span>Sandbox</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="quiz">
+        <span class="bnav-icon" data-icon="spark"></span>
+        <span>Quiz</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="saved">
+        <span class="bnav-icon" data-icon="bookmark"></span>
+        <span>Saved</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Command Detail Drawer / Modal -->
+  <div class="modal-backdrop" id="detail-backdrop" hidden>
+    <div class="detail-sheet" id="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-content" id="detail-content"></div>
+    </div>
+  </div>
+
+  <!-- iOS / Manual PWA Install Guide Modal -->
+  <div class="modal-backdrop" id="install-backdrop" hidden>
+    <div class="info-modal" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+      <button type="button" class="close-modal-btn" id="close-install-modal" aria-label="Close">×</button>
+      <h2 id="install-modal-title">Install CMD4All App</h2>
+      <p class="muted">Keep all 130 Windows CMD commands, the interactive sandbox, and quizzes right on your home screen — even without internet.</p>
+      <div class="install-steps">
+        <div class="install-step">
+          <strong>Android / Chrome / Edge</strong>
+          <span>Tap the browser menu (⋮) and choose <em>Install app</em> or <em>Add to Home screen</em>.</span>
+        </div>
+        <div class="install-step">
+          <strong>iPhone / iPad (Safari)</strong>
+          <span>Tap the <em>Share</em> button (square with arrow), then tap <em>Add to Home Screen</em>.</span>
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary full-width" id="got-it-install">Got it</button>
+    </div>
+  </div>
+
+  <!-- Toast / SW Update Banner -->
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <script src="/js/icons.js" defer></script>
+  <script src="/js/features.js" defer></script>
+  <script src="/js/sandbox.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

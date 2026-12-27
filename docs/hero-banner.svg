@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="CMD4All — Learn Windows Command Prompt">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b12"/>
+      <stop offset="50%" stop-color="#0d1522"/>
+      <stop offset="100%" stop-color="#09101a"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="85%" cy="82%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRose" cx="72%" cy="12%" r="42%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="accentBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glowCyan)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glowGreen)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glowRose)"/>
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="26.5" fill="none" stroke="url(#accentBorder)" stroke-width="2"/>
+
+  <!-- Left Content Column -->
+  <!-- Brand Chip -->
+  <g transform="translate(64, 58)">
+    <rect width="234" height="34" rx="17" fill="#0f2538" stroke="#0284c7" stroke-opacity="0.55"/>
+    <circle cx="19" cy="17" r="5" fill="#34d399"/>
+    <text x="34" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#7dd3fc" letter-spacing="0.4">OFFLINE-FIRST PWA · v2.0.0</text>
+  </g>
+
+  <!-- Logo Mark + Title -->
+  <g transform="translate(64, 114)">
+    <rect width="70" height="70" rx="18" fill="#0f1b2b" stroke="#243a54" stroke-width="2"/>
+    <path d="M20 24 L37 35 L20 46" fill="none" stroke="#38bdf8" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="41" y="42" width="17" height="6" rx="3" fill="#34d399"/>
+    <text x="90" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="60" font-weight="900" fill="#f1f5f9" letter-spacing="-2">CMD</text>
+    <text x="233" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="60" font-weight="900" fill="url(#titleGrad)" letter-spacing="-2">4All</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="64" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#e2e8f0" letter-spacing="-0.3">
+    Master Windows Command Prompt
+  </text>
+  <text x="64" y="266" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" fill="#94a3b8">
+    130 commands · 390 real examples · Interactive UAC sandbox
+  </text>
+  <text x="64" y="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" fill="#94a3b8">
+    Batch pitfall checker · 8 playbooks · Quizzes &amp; flashcards
+  </text>
+
+  <!-- Track Pills -->
+  <g transform="translate(64, 324)">
+    <rect width="144" height="36" rx="18" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.55"/>
+    <circle cx="19" cy="18" r="5" fill="#34d399"/>
+    <text x="32" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#6ee7b7">Beginner · 42</text>
+
+    <g transform="translate(156, 0)">
+      <rect width="166" height="36" rx="18" fill="#78350f" fill-opacity="0.5" stroke="#fbbf24" stroke-opacity="0.55"/>
+      <circle cx="19" cy="18" r="5" fill="#fbbf24"/>
+      <text x="32" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#fde68a">Intermediate · 45</text>
+    </g>
+
+    <g transform="translate(334, 0)">
+      <rect width="146" height="36" rx="18" fill="#881337" fill-opacity="0.5" stroke="#fb7185" stroke-opacity="0.55"/>
+      <circle cx="19" cy="18" r="5" fill="#fb7185"/>
+      <text x="32" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#fecdd3">Advanced · 43</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Terminal Showcase Window -->
+  <g transform="translate(640, 54)">
+    <!-- Soft Drop Glow -->
+    <rect x="8" y="14" width="496" height="312" rx="20" fill="#000000" fill-opacity="0.45"/>
+    <!-- Window Frame -->
+    <rect width="496" height="312" rx="18" fill="#060a10" stroke="#24354c" stroke-width="1.6"/>
+    <!-- Title Bar -->
+    <rect width="496" height="40" rx="18" fill="#101927"/>
+    <rect y="22" width="496" height="18" fill="#101927"/>
+    <line x1="0" y1="40" x2="496" y2="40" stroke="#1f2f45" stroke-width="1"/>
+    <circle cx="22" cy="20" r="6" fill="#fb7185"/>
+    <circle cx="42" cy="20" r="6" fill="#fbbf24"/>
+    <circle cx="62" cy="20" r="6" fill="#34d399"/>
+    <text x="248" y="25" text-anchor="middle" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="12" fill="#8da2be">Administrator: Command Prompt</text>
+
+    <!-- Terminal Lines -->
+    <g font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13.5">
+      <text x="22" y="74" fill="#38bdf8">C:\Users\Learner&gt;</text>
+      <text x="172" y="74" fill="#f1f5f9">ipconfig</text>
+      <text x="246" y="74" fill="#fbbf24">/flushdns</text>
+      <text x="22" y="96" fill="#34d399">Successfully flushed the DNS Resolver Cache.</text>
+
+      <text x="22" y="132" fill="#38bdf8">C:\Users\Learner&gt;</text>
+      <text x="172" y="132" fill="#f1f5f9">netstat</text>
+      <text x="236" y="132" fill="#fbbf24">-ano</text>
+      <text x="278" y="132" fill="#fb7185">|</text>
+      <text x="294" y="132" fill="#f1f5f9">findstr</text>
+      <text x="358" y="132" fill="#34d399">":3000"</text>
+      <text x="22" y="154" fill="#94a3b8">TCP   0.0.0.0:3000   LISTENING   12480</text>
+
+      <text x="22" y="190" fill="#38bdf8">C:\Users\Learner&gt;</text>
+      <text x="172" y="190" fill="#f1f5f9">certutil</text>
+      <text x="246" y="190" fill="#fbbf24">-hashfile</text>
+      <text x="328" y="190" fill="#e2e8f0">app.zip</text>
+      <text x="394" y="190" fill="#a78bfa">SHA256</text>
+      <text x="22" y="212" fill="#34d399">8f3d9a4c21e7b065...fe12c (verified)</text>
+
+      <text x="22" y="248" fill="#38bdf8">C:\Users\Learner&gt;</text>
+      <text x="172" y="248" fill="#f1f5f9">dism</text>
+      <text x="214" y="248" fill="#fbbf24">/Online /RestoreHealth</text>
+      <text x="22" y="270" fill="#7dd3fc">[=========================100.0%=========================]</text>
+
+      <text x="22" y="298" fill="#38bdf8">C:\Users\Learner&gt;</text>
+      <rect x="172" y="286" width="9" height="15" rx="2" fill="#34d399"/>
+    </g>
+  </g>
+</svg>

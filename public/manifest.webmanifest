@@ -1,0 +1,63 @@
+{
+  "name": "CMD4All — Learn Windows Command Prompt",
+  "short_name": "CMD4All",
+  "description": "Mobile-first interactive guide to learn Windows CMD commands across Beginner, Intermediate, and Advanced levels — works completely offline.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0f14",
+  "theme_color": "#0ea5e9",
+  "lang": "en",
+  "categories": ["education", "developer", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse Commands",
+      "short_name": "Commands",
+      "description": "Search all 130 Windows CMD commands",
+      "url": "/commands",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "CMD Sandbox",
+      "short_name": "Sandbox",
+      "description": "Practice commands in an interactive terminal",
+      "url": "/sandbox",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Take a Quiz",
+      "short_name": "Quiz",
+      "description": "Test your Windows CMD mastery",
+      "url": "/quiz",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
